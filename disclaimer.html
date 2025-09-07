@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disclaimer - Lootiboo.world Interactive Entertainment</title>
+    <meta name="description" content="Important disclaimer information for Lootiboo.world's social entertainment platform.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel='shortcut icon' type='image/x-icon' href='favicon.ico' />
+    <style>
+        :root {
+            --primary: #FF6F61;
+            --secondary: #FFA500;
+            --accent: #FF4E8C;
+            --dark: #2A2D43;
+            --light: #FFFFFF;
+            --gray: #F8F6F4;
+            --text-dark: #3C3C3C;
+            --text-light: #7D7D7D;
+            --gradient-primary: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            --gradient-accent: linear-gradient(135deg, var(--accent) 0%, #FFD580 100%);
+            --shadow-sm: 0 4px 12px rgba(255, 111, 97, 0.1);
+            --shadow-md: 0 8px 24px rgba(255, 111, 97, 0.15);
+            --shadow-lg: 0 12px 36px rgba(255, 111, 97, 0.2);
+            --border-radius: 16px;
+            --border-radius-lg: 24px;
+            --border-radius-xl: 32px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            color: var(--text-dark);
+            background-color: var(--gray);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Quicksand', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 20px 0;
+            z-index: 1000;
+            background-color: rgba(42, 45, 67, 0.95);
+        }
+
+        header.scrolled {
+            background-color: rgba(42, 45, 67, 0.95);
+            padding: 12px 0;
+            backdrop-filter: blur(10px);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            font-size: 28px;
+            font-weight: 800;
+            color: var(--light);
+            text-decoration: none;
+        }
+
+        .logo-img {
+            width: 40px;
+            height: 40px;
+            margin-right: 12px;
+            background: var(--gradient-primary);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo-img i {
+            color: white;
+            font-size: 20px;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 32px;
+        }
+
+        .nav-link {
+            color: var(--light);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+            position: relative;
+            font-family: 'Quicksand', sans-serif;
+        }
+
+        .nav-link:hover {
+            color: var(--accent);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--light);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Page content */
+        .page-content {
+            padding: 120px 0 80px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 4px;
+            background: var(--gradient-primary);
+            border-radius: 2px;
+        }
+
+        /* Content cards */
+        .content-card {
+            background-color: var(--light);
+            border-radius: var(--border-radius-lg);
+            padding: 2.5rem 2rem;
+            margin-bottom: 30px;
+            box-shadow: var(--shadow-md);
+            transition: all 0.3s ease;
+            height: auto;
+            position: relative;
+        }
+
+        .content-card:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--gradient-accent);
+        }
+
+        .content-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .content-card h3 {
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+        }
+
+        /* List styling */
+        ul {
+            padding-left: 1.2rem;
+        }
+
+        li {
+            margin-bottom: 0.8rem;
+            line-height: 1.6;
+        }
+
+        .disclaimer-list {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        .disclaimer-list li {
+            margin-bottom: 1.5rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .disclaimer-list li:before {
+            content: '•';
+            color: var(--accent);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: var(--light);
+            padding: 60px 0 30px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-column h3 {
+            font-size: 1.25rem;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 30px;
+            height: 3px;
+            background: var(--accent);
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: var(--text-light);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--light);
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background: var(--primary);
+            transform: translateY(-3px);
+        }
+
+        .legal-notice {
+            background: rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            border-radius: var(--border-radius);
+            margin-top: 30px;
+            font-size: 0.9rem;
+            text-align: center;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        .responsible-entertainment {
+            margin-top: 2rem;
+        }
+
+        .responsible-entertainment h5 {
+            margin-bottom: 1rem;
+            color: var(--text-light);
+        }
+
+        .responsible-logos {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .responsible-logos img {
+            max-height: 30px;
+            border-radius: 5px;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 968px) {
+            .nav-menu {
+                gap: 20px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .content-card {
+                padding: 1.5rem;
+            }
+            
+            .footer-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .footer-column h3::after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+
+            .nav-menu {
+                position: fixed;
+                top: 80px;
+                left: -100%;
+                flex-direction: column;
+                background-color: var(--dark);
+                width: 100%;
+                text-align: center;
+                transition: 0.3s;
+                box-shadow: 0 10px 27px rgba(0, 0, 0, 0.05);
+                padding: 20px 0;
+                gap: 0;
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .nav-menu li {
+                margin: 15px 0;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .page-content {
+                 padding: 140px 0 80px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <div class="logo-img">
+                    <i class="fas fa-dice-d20"></i>
+                </div>
+                LOOTIBOO.WORLD
+            </a>
+            
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="play.html" class="nav-link">Play</a></li>
+                <li><a href="disclaimer.html" class="nav-link">Disclaimer</a></li>
+                <li><a href="terms.html" class="nav-link">Terms</a></li>
+                <li><a href="privacy.html" class="nav-link">Privacy</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Disclaimer Page Content -->
+    <div class="page-content">
+        <div class="container">
+            <h2 class="section-title">Website Disclaimer</h2>
+            
+            <div class="content-card">
+                <h3>Important Information Regarding Our Services</h3>
+                <p>This disclaimer governs your use of Lootiboo.world's website and services. By accessing our platform, you accept this disclaimer in full. If you disagree with any part of this disclaimer, please refrain from using our website.</p>
+                
+                <p>Lootiboo.world provides social entertainment experiences designed for amusement purposes only. Our platform does not offer gambling services, financial transactions, or opportunities to win real money or prizes of monetary value.</p>
+            </div>
+
+            <div class="content-card">
+                <h3>Entertainment-Only Provision</h3>
+                <p>All activities, games, and interactions on Lootiboo.world are strictly for entertainment purposes. No real currency can be deposited, wagered, or withdrawn from our platform. Any virtual credits, points, or rewards have no cash value and cannot be redeemed for monetary value.</p>
+                
+                <p>Our services are intended for personal enjoyment and social interaction only. They should not be construed as gambling or gaming activities that involve financial risk.</p>
+            </div>
+
+            <div class="content-card">
+                <h3>Age Restrictions</h3>
+                <p>Lootiboo.world is intended for users who are 18 years of age or older. By accessing our platform, you confirm that you meet this age requirement. We do not knowingly collect any personal information from individuals under the age of 18.</p>
+                
+                <p>If you are below the age of 18, please discontinue use of our services immediately. Parents and guardians are encouraged to monitor their children's online activities and use appropriate filtering software to restrict access to platforms that may be inappropriate.</p>
+            </div>
+
+            <div class="content-card">
+                <h3>Intellectual Property Rights</h3>
+                <p>Unless otherwise stated, Lootiboo.world and/or its licensors own the intellectual property rights for all material on this website. All intellectual property rights are reserved. You may view and/or print pages from lootiboo.world for your own personal use, subject to restrictions set in these terms and conditions.</p>
+                
+                <p>You must not republish, sell, rent, or sub-license material from our website without explicit written permission. Redistribution of content is prohibited without proper authorization.</p>
+            </div>
+
+            <div class="content-card">
+                <h3>User Responsibilities</h3>
+                <p>As a user of Lootiboo.world, you agree to use our services responsibly and in accordance with all applicable laws and regulations. You are solely responsible for:</p>
+                
+                <ul class="disclaimer-list">
+                    <li>Maintaining the confidentiality of your account information</li>
+                    <li>All activities that occur under your account</li>
+                    <li>Ensuring that your use of our services complies with local laws</li>
+                    <li>Any content you post or share on our platform</li>
+                    <li>The consequences of any misuse of our services</li>
+                </ul>
+            </div>
+
+            <div class="content-card">
+                <h3>Limitations of Liability</h3>
+                <p>Lootiboo.world will not be liable to you (whether under the law of contract, the law of torts, or otherwise) in relation to the contents of, or use of, or otherwise in connection with, this website:</p>
+                
+                <ul class="disclaimer-list">
+                    <li>For any indirect, special, or consequential loss</li>
+                    <li>For any business losses, loss of revenue, income, profits, or anticipated savings</li>
+                    <li>For any loss or corruption of information or data</li>
+                    <li>For any interruptions in service or website availability</li>
+                </ul>
+                
+                <p>These limitations of liability apply even if Lootiboo.world has been expressly advised of the potential loss.</p>
+            </div>
+
+            <div class="content-card">
+                <h3>External Links Disclaimer</h3>
+                <p>Our website may contain links to external websites that are not provided or maintained by or in any way affiliated with Lootiboo.world. Please note that we do not guarantee the accuracy, relevance, timeliness, or completeness of any information on these external websites.</p>
+                
+                <p>The inclusion of any links does not necessarily imply a recommendation or endorse the views expressed within them. We have no control over the nature, content, and availability of those sites.</p>
+            </div>
+
+            <div class="content-card">
+                <h3>Service Availability</h3>
+                <p>We strive to ensure that Lootiboo.world is available 24/7; however, we cannot guarantee uninterrupted access to our services. We may suspend, withdraw, or restrict the availability of all or any part of our platform for business and operational reasons without notice.</p>
+                
+                <p>Lootiboo.world will not be liable if for any reason our website is unavailable at any time or for any period. From time to time, we may restrict access to some parts or all of our website.</p>
+            </div>
+
+            <div class="content-card">
+                <h3>Changes to This Disclaimer</h3>
+                <p>We may update this disclaimer from time to time to reflect changes in our practices or for other operational, legal, or regulatory reasons. The revised version will be effective at the time we post it, unless otherwise noted.</p>
+                
+                <p>We encourage you to periodically review this page for the latest information on our disclaimer terms. Your continued use of Lootiboo.world after any changes to this disclaimer will constitute your acceptance of such changes.</p>
+            </div>
+
+            <div class="content-card">
+                <h3>Contact Information</h3>
+                <p>If you have any questions about this disclaimer, please contact us through the appropriate channels on our website. We value your feedback and will respond to legitimate inquiries in a timely manner.</p>
+                
+                <p>Last updated: January 2025</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h3>Lootiboo.world</h3>
+                    <p>Building connections through interactive social entertainment experiences that spark joy and creativity.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="play.html">Play</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#">Support</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="terms.html">Terms of Service</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="disclaimer.html">Disclaimer</a></li>
+                        <li><a href="#">Responsible Play</a></li>
+                        <li><a href="#">Age Restrictions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Support</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">System Status</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="legal-notice">
+                <p><strong>Entertainment Notice:</strong> Lootiboo.world is intended for users 18 years and older. All content is provided for entertainment purposes only with no financial elements involved. No real currency can be spent or won.</p>
+            </div>
+            
+            <div class="responsible-entertainment">
+                <h5>Responsible Entertainment</h5>
+                <div class="responsible-logos">
+                    <a href="https://www.gamblingtherapy.org/" target="_blank">
+                        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='40' viewBox='0 0 100 40'><rect width='100' height='40' fill='%23f8f9fa' rx='5'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='10' fill='%23121212'>Entertainment Therapy</text></svg>" alt="Support for responsible entertainment">
+                    </a>
+                    <a href="https://www.gambleaware.org/" target="_blank">
+                        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='40' viewBox='0 0 100 40'><rect width='100' height='40' fill='%23f8f9fa' rx='5'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='10' fill='%23121212'>PlayAware</text></svg>" alt="Entertainment awareness">
+                    </a>
+                    <a href="https://www.gamstop.co.uk/" target="_blank">
+                        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='40' viewBox='0 0 100 40'><rect width='100' height='40' fill='%23f8f9fa' rx='5'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='10' fill='%23121212'>PlayStop</text></svg>" alt="Entertainment control">
+                    </a>
+                </div>
+            </div> <br>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Lootiboo.world Interactive. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const navMenu = document.querySelector('.nav-menu');
+        
+        mobileMenuBtn.addEventListener('click', function() {
+            navMenu.classList.toggle('active');
+            mobileMenuBtn.innerHTML = navMenu.classList.contains('active') ? 
+                '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>';
+        });
+    </script>
+</body>
+</html>
